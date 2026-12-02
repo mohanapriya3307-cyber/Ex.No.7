@@ -30,7 +30,7 @@ o Notify user of overlapping appointments or free time slots.
 o Suggest daily wellness advice (hydration, exercise, screen-time breaks).
 o Adapt suggestions based on past user preferences and responses.
 
-# **Experiment: Prompt-Based Personal Productivity Assistant Using ChatGPT**
+# **Title: Prompt-Based Personal Productivity Assistant Using ChatGPT**
 
 ## **2. AI Tools Required**
 
